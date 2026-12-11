@@ -1,7 +1,7 @@
 {
   "id": "com.hellogaaoo.earthquake",
   "name": "地震预警",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "HelloGaoo",
   "description": "地震预警全屏提醒与倒计时，支持语音播报、地震演练。",
   "entrance": "EarthquakeWarning.dll",
