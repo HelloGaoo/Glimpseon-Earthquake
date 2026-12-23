@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>EarthquakeWarning</AssemblyName>
+    <RootNamespace>EarthquakeWarning</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GlimpseonSdkProject Condition="'$(GlimpseonSdkProject)' == ''">..\Glimpseon\sdk\Glimpseon.Sdk\Glimpseon.Sdk.csproj</GlimpseonSdkProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Plugin.cs" />
+    <ProjectReference Include="$(GlimpseonSdkProject)">
+      <Private>false</Private>
+    </ProjectReference>
+  </ItemGroup>
+
+</Project>
